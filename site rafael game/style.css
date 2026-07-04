@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Roboto:wght@300;400;700&display=swap');
+
+body{
+    margin: 0;
+    background-color: #1b1b1b;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+}
+
+header{
+    background-color: #7a0000;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 50px;
+    color: #f1c40f;
+}
+
+header p{
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.menu{
+    background-color: #111;
+    text-align: center;
+    padding: 15px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    color: #f1c40f;
+}
+
+.banner {
+    width: 85;
+    max-width: 900px;
+    display: block;
+    margin: 0 auto;
+}
+
+.conteudo{
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.caixa{
+    background-color: #2b2b2b;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-left: 6px solid darkred;
+    border-radius: 8px;
+}
+
+.caixa h2{
+    font-family: 'Cinzel', serif;
+    color: #f1c40f;
+    font-size: 34px;
+}
+
+.caixa p{
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.caixa img{
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.personagem{
+    background-color: #2b2b2b;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.personagem img{
+    width: 280px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.personagem h2{
+    font-family: 'Cinzel', serif;
+    color: #f1c40f;
+}
+
+.personagem p{
+    text-align: justify;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+ul{
+    font-size: 20px;
+    line-height: 2;
+}
+
+form{
+    background-color: #2b2b2b;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+label{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+textarea{
+    height: 120px;
+}
+
+button{
+    background-color: darkred;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 17px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #b30000;
+}
+
+footer{
+    background-color: #7a0000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p{
+    margin: 5px;
+    font-size: 17px;
+}
